@@ -1,0 +1,43 @@
+{
+    "format":  1,
+    "plugins":  [
+                    {
+                        "id":  "example.payday",
+                        "name":  "发薪倒计时",
+                        "author":  "悦岛",
+                        "version":  "1.0.0",
+                        "size":  66052,
+                        "sha256":  "d12da61218d6fa31bc3075c440ded43359a508681bac464944e444d2d86ce4b3",
+                        "owner":  "tasks",
+                        "presentation":  {
+                                             "description":  "发薪日倒计时卡片示例插件",
+                                             "updated_on":  "2026-12-12",
+                                             "official":  false,
+                                             "sample":  false,
+                                             "maintainer":  "悦岛"
+                                         },
+                        "revoked":  {
+
+                                    }
+                    },
+                    {
+                        "id":  "example.countdown",
+                        "name":  "通用倒计时",
+                        "author":  "悦岛",
+                        "version":  "1.0.0",
+                        "size":  66535,
+                        "sha256":  "66d53ba30fd1e893adde8dfebdd36efb9f644dfe9c0059885ef7be1d3e1b81d6",
+                        "owner":  "tasks",
+                        "presentation":  {
+                                             "description":  "纪念日/倒计时日历标注示例插件",
+                                             "updated_on":  "2026-12-12",
+                                             "official":  false,
+                                             "sample":  false,
+                                             "maintainer":  "悦岛"
+                                         },
+                        "revoked":  {
+
+                                    }
+                    }
+                ]
+}
